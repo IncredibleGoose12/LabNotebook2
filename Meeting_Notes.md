@@ -1,3 +1,21 @@
+# 12/3/2026
+## What I accomplished last week
+- Got completely caught up with grading, made it through alll my reports and worksheets. I just have a single worksheet left to grade, and the final exam of course. 
+- I finished the outline for my cancer genomics final project
+- Take home exam (final) for ecology
+- Administering my first final was a bit scary, it definitely took longer than I had expected (I had two students there the whole 3 hours)
+- I have not made any progress on PCRs since we last spoke
+### Notes
+
+## What I plan to do this week
+- Weekend is to finish up grading, as well as my cancer genomics rough draft (a further progressed outline)
+- I have my last research connection for ecology, but I forget if there is an actual final for the class as well. I aced out of cancer genomics final, at least. Happy about that one
+- Also for ecology, I need to make some maps in GBIS (only 6 total, not so bad. same area over time).
+- I am hoping that I can be completely done with all grading this weekend and the most pressing of my assignments
+## Sarah notes
+
+
+ ____________________
 # 11/19/2026
 ## What I accomplished last week
 
