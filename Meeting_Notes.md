@@ -1,3 +1,24 @@
+
+# 12/3/2026
+## What I accomplished last week
+- Finished up all of my Applied Biology assignments, that class is wrapped. 
+- I finished my cancer genomics final project
+	- I also had to put together a quick presentation to go with it that I'm giving today (Thursday), I'll let you know how it went
+- Ecology Final Project data got divided up between my group and I, and I finished my maps. I still need to do a write up of it. That shouldn't be more than 3-4 pages double spaced, so it's quick.
+### Notes
+
+## What I plan to do this week
+- I said I did my ecology final last week, that was actually exam 2 I was talking about. Exam 3 opens up today (Thursday) and I have until the following week to do it. This time I'm gonna actually do a few questions a day. I haven't really tried that before
+- Cancer genomics final project oral component
+- Ecology Final Project Writeup (Weekend)
+- Ecology Final Project Poster (Meeting with group on Friday and Early next week)
+- Ecology Exam 3 Oral Component
+- Cancer Genomics Final Project Peer Review (Weekend)
+- Grade final exams
+- I think that is everything for school.
+## Sarah notes
+
+____
 # 12/3/2026
 ## What I accomplished last week
 - Got completely caught up with grading, made it through alll my reports and worksheets. I just have a single worksheet left to grade, and the final exam of course. _Awesome!!_
@@ -6,6 +27,7 @@
 - Administering my first final was a bit scary, it definitely took longer than I had expected (I had two students there the whole 3 hours) _ah yes, but good job_
 - I have not made any progress on PCRs since we last spoke _ok thats totally fine! Lets reflect a little on why you thought you could make progress over thanksgiving and what you can learn going forward about how much time things take?_
 ### Notes
+- Plan to meet with Sarah week of 1/4 to learn how to do second round PCR, even if not done with first round.
 
 ## What I plan to do this week
 - Weekend is to finish up grading, as well as my cancer genomics rough draft (a further progressed outline)
