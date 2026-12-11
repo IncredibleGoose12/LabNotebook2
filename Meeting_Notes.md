@@ -1,3 +1,65 @@
+
+# 12/3/2026
+## What I accomplished last week
+- Finished up all of my Applied Biology assignments, that class is wrapped. 
+- I finished my cancer genomics final project
+	- I also had to put together a quick presentation to go with it that I'm giving today (Thursday), I'll let you know how it went
+- Ecology Final Project data got divided up between my group and I, and I finished my maps. I still need to do a write up of it. That shouldn't be more than 3-4 pages double spaced, so it's quick.
+### Notes
+
+## What I plan to do this week
+- I said I did my ecology final last week, that was actually exam 2 I was talking about. Exam 3 opens up today (Thursday) and I have until the following week to do it. This time I'm gonna actually do a few questions a day. I haven't really tried that before
+- Cancer genomics final project oral component
+- Ecology Final Project Writeup (Weekend)
+- Ecology Final Project Poster (Meeting with group on Friday and Early next week)
+- Ecology Exam 3 Oral Component
+- Cancer Genomics Final Project Peer Review (Weekend)
+- Grade final exams
+- I think that is everything for school.
+## Sarah notes
+
+____
+# 12/3/2026
+## What I accomplished last week
+- Got completely caught up with grading, made it through alll my reports and worksheets. I just have a single worksheet left to grade, and the final exam of course. _Awesome!!_
+- I finished the outline for my cancer genomics final project _nice_
+- Take home exam (final) for ecology _great!_
+- Administering my first final was a bit scary, it definitely took longer than I had expected (I had two students there the whole 3 hours) _ah yes, but good job_
+- I have not made any progress on PCRs since we last spoke _ok thats totally fine! Lets reflect a little on why you thought you could make progress over thanksgiving and what you can learn going forward about how much time things take?_
+### Notes
+- Plan to meet with Sarah week of 1/4 to learn how to do second round PCR, even if not done with first round.
+
+## What I plan to do this week
+- Weekend is to finish up grading, as well as my cancer genomics rough draft (a further progressed outline)
+- I have my last research connection for ecology, but I forget if there is an actual final for the class as well. I aced out of cancer genomics final, at least. Happy about that one _thats awesome!!!_
+- Also for ecology, I need to make some maps in GBIS (only 6 total, not so bad. same area over time).
+- I am hoping that I can be completely done with all grading this weekend and the most pressing of my assignments _great!_
+## Sarah notes
+
+
+ ____________________
+# 11/19/2026
+## What I accomplished last week
+
+- A ton of classwork. It feels like I have been a frog in a boiling pot who has just now realized the temperature.
+	- Research connection 2 + Presentation that is associated with it
+	- Cancer Genomics Quiz 4 preparation, it was brutal and my entire group (we do a group version after) was certainly struggling. I feel like I did okay. I dunno
+	- Final project work for Ecology, found and cleaned a dataset for Beaver range distribution in Mass (observation based) from 1990-2020 and want to compare the extreme temporal ends of that dataset.
+	- I managed to get two PCRs done, the PCRs I came in on Saturday for. I did not get any done on Friday or Monday like I wanted to (Friday I spent grading to catch up for the big grading thing I need to do over break, Monday I just crashed out.)
+	- A ton of little assignments for Applied Biology (career reflection, IDP thing, and a report on an AI tool.)
+- I'm sure I did other things, I'm just failing to remember what they were.
+- Part of this is definitely an objective high workload, in combination with high stress and emotional distress. My family circumstance is taking a huge toll on me, especially with it being the holidays.
+- I always figure out a way to half ass everything, but then I wind up doing a poorer performance that I would like, or for example these meeting notes. I'm sitting here waiting for my student to meet up with me, he's late so I get to work on them.
+### Notes
+
+## What I plan to do this week
+- Idk if I'm gonna go home for thanksgiving. I'm leaning towards no. It'll be rough on my mother, and my father will surely be happy about it, but between all the coursework and PCR I need to do to catch up, it just doesn't seem like a wise decision.
+- I need to grade a big report over this break, come up with some outline for a final project I haven't even started (though it doesn't look too horrible) by Wednesday, timer is ticking for my next (and last) Research Connection for Ecology. In addition to the weekly 'flipped-classroom' work I need to do for Cancer Genomics. God I hate flipped classroom so much. If I fail to learn a concept, the thing I am in the class to do, there is no opportunity to actually learn before being punished. It is stressful.
+- The days off will be so nice for me to just do some work. Going home to my family would just ruin my mood. It would be a waste of a good extra long weekend.
+- I'm two PCRs behind where I thought we would be at this point
+
+_____
+
 # 11/04/2026
 
 ## What I accomplished last week
